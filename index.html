@@ -14,7 +14,7 @@
   <meta property="og:image" content="https://drstevetravel.com/images/Dr_Steve_Travel_Web_Logo_2Rows.svg" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="images/Dr_Steve_Travel_Web_Logo_2Rows.svg" />
+  <link rel="icon" type="image/png" href="images/dr_favicon.png" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -32,6 +32,18 @@
       }
     }
   </script>
+
+  <!-- Instagram Feed Embed Styles -->
+<style>
+    #instagram-feed-embed img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      background: transparent !important;
+    }
+  </style>
+</head>
+
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
 
@@ -327,11 +339,15 @@
         2. Connect @dr.steve.travel and copy their 1-line embed code
         3. Paste it inside the div below!
       -->
-      <div id="instagram-feed-embed" class="bg-white border border-dashed border-brandSky rounded-2xl p-10 text-slate-500">
-        <p class="font-medium text-brandNavy mb-2">Live Instagram Feed (@dr.steve.travel)</p>
-        <p class="text-sm max-w-md mx-auto">
-          Connect <strong>@dr.steve.travel</strong> using a free widget from <strong>Behold.so</strong> or <strong>Elfsight</strong> and paste your embed snippet right here in <code>index.html</code>.
-        </p>
+      <div id="instagram-feed-embed" class="w-full">
+<behold-widget feed-id="n5iqwzzfqeqQ0Ztjp3wH"></behold-widget>
+<script>
+  (() => {
+    if(window.__bhldScript)return;window.__bhldScript=true;
+    const d=document,s=d.createElement("script");s.type="module";
+    s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+  })();
+</script>
       </div>
     </div>
   </section>

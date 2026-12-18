@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Steve Travel | Disney, Cruises, Universal, All-Inclusives & Luxury Travel</title>
+  <meta name="description" content="Need Travel Help? Call the Doctor! Travel Agent specializing in Disney, Cruises, Universal, All-Inclusives, Tours, & Luxury Travel. All services cost you NOTHING EXTRA—plus credit card points optimization." />
+  
+  <!-- Open Graph / Social Sharing Preview (Facebook, LinkedIn, iMessage) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://drstevetravel.com/" />
+  <meta property="og:title" content="Dr. Steve Travel | Need Travel Help?  Call the Doctor!" />
+  <meta property="og:description" content="Specializing in Disney, Cruises, Universal, All-Inclusives, Tours, & Luxury Travel. All services cost you NOTHING EXTRA and I'll help you maximize your travel points!" />
+  <meta property="og:image" content="https://drstevetravel.com/images/Dr_Steve_Travel_Web_Logo_2Rows.svg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/Dr_Steve_Travel_Web_Logo_2Rows.svg" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandNavy: '#003366',
+            brandDark: '#002244',
+            brandSky: '#B3CDE0',
+            brandIce: '#F0F6FA',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center">
+        <img 
+          src="images/Dr_Steve_Travel_Web_Logo_2Rows.svg" 
+          alt="Dr. Steve Travel Logo" 
+          class="h-12 sm:h-14 w-auto"
+        />
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-brandNavy">
+        <a href="#about" class="hover:text-blue-600 transition">About</a>
+        <!-- <a href="#links" class="hover:text-blue-600 transition">Links & Partners</a> -->
+        <a href="#highlights" class="hover:text-blue-600 transition">Trips & Deals</a>
+        <a href="#reviews" class="hover:text-blue-600 transition">Reviews</a>
+        <a href="#social" class="hover:text-blue-600 transition">Socials</a>
+        <a href="#quote" class="bg-brandNavy text-white px-4 py-2.5 rounded-lg hover:bg-brandDark transition shadow-sm">
+          Request a Quote
+        </a>
+      </nav>
+
+      <!-- Mobile CTA -->
+      <a href="#quote" class="md:hidden bg-brandNavy text-white text-xs font-semibold px-3.5 py-2 rounded-lg">
+        Get a Quote
+      </a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="bg-gradient-to-br from-brandNavy via-brandDark to-slate-900 text-white py-16 sm:py-24">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <span class="inline-block bg-brandSky/20 text-brandSky border border-brandSky/30 text-xs font-semibold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+        Need Travel Help? &nbsp; Call the Doctor!
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+        Your Prescription for<br class="hidden sm:inline" />
+        <span class="text-brandSky">an Unforgettable Vacation</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-200 mb-8">
+        Specializing in <strong>Disney, Cruises, Universal, All-Inclusives, Tours, Luxury Travel, and more!</strong> My concierge services are <strong>FREE</strong> for all clients — I'll even help you choose which credit cards to use to maximize your savings and travel points!
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#quote" class="w-full sm:w-auto bg-brandSky text-brandNavy font-bold px-7 py-3.5 rounded-xl hover:bg-white transition shadow-lg">
+          Start Your Free Trip Quote
+        </a>
+                <a href="#social" class="w-full sm:w-auto border border-white/30 text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-white/10 transition">
+          Connect on Socials
+        </a>
+        <!-- <a href="#links" class="w-full sm:w-auto border border-white/30 text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-white/10 transition">
+          Explore Partner Portals
+        </a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT DR. STEVE TRAVEL ==================== -->
+  <section id="about" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+        <!-- Left Column: Photo -->
+        <div class="lg:col-span-5">
+          <img
+            id="about-photo"
+            src="images/steve-paris.jpg"
+            alt="Dr. Steve in Paris with the Eiffel Tower in the background"
+            class="w-full h-auto rounded-2xl shadow-md border border-slate-200"
+          />
+        </div>
+
+        <!-- Right Column: Bio & Value Highlights -->
+        <div class="lg:col-span-7">
+          <span id="about-badge" class="inline-block bg-brandIce text-brandNavy text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-3">
+            Need Travel Help?&nbsp;&nbsp;Call the Doctor!
+          </span>
+          <h2 id="about-headline" class="text-2xl sm:text-3xl font-bold text-brandNavy mb-4">
+            Why "Dr. Steve"? A Ph.D. in Education—and an "Honorary Doctorate" in Travel.
+          </h2>
+          <div id="about-paragraphs" class="space-y-4 text-slate-600 leading-relaxed"></div>
+
+          <div class="mt-6 bg-brandIce border border-brandSky/50 rounded-xl p-5">
+            <h3 class="font-bold text-brandNavy text-sm uppercase tracking-wider mb-3">Why Book With Dr. Steve?</h3>
+            <ul id="about-highlights" class="space-y-2 text-sm text-slate-700"></ul>
+          </div>
+
+<!-- CTA Button + Social Icons Row -->
+          <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+            <a href="#quote"
+               class="inline-flex items-center justify-center bg-brandNavy text-white text-sm font-bold px-6 py-2.5 rounded-xl hover:bg-brandDark transition shadow-sm">
+              Get Started Now →
+            </a>
+
+            <div class="flex items-center gap-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Connect:</span>
+
+              <a id="about-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook" title="Follow on Facebook"
+                 class="inline-flex items-center justify-center w-9 h-9 bg-brandIce text-brandNavy rounded-lg hover:bg-brandNavy hover:text-white transition">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+              </a>
+
+              <a id="about-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram" title="Follow @dr.steve.travel on Instagram"
+                 class="inline-flex items-center justify-center w-9 h-9 bg-brandIce text-brandNavy rounded-lg hover:bg-brandNavy hover:text-white transition">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+
+              <a id="about-tt" href="#" target="_blank" rel="noopener" aria-label="TikTok" title="Watch @drstevetravel on TikTok"
+                 class="inline-flex items-center justify-center w-9 h-9 bg-brandIce text-brandNavy rounded-lg hover:bg-brandNavy hover:text-white transition">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              </a>
+
+              <a id="about-li" href="#" target="_blank" rel="noopener" aria-label="LinkedIn" title="Connect on LinkedIn"
+                 class="hidden inline-flex items-center justify-center w-9 h-9 bg-brandIce text-brandNavy rounded-lg hover:bg-brandNavy hover:text-white transition">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </div>
+          </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==================== TRIPS & DEAL HIGHLIGHTS ==================== -->
+  <section id="highlights" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-2xl sm:text-3xl font-bold text-brandNavy">Specialties & Trip Highlights</h2>
+      <p class="text-slate-600 mt-2">Inspiration from real client journeys and current travel specialties.</p>
+    </div>
+    <div id="highlights-container" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+  </section>
+
+  <!-- ==================== QUOTE REQUEST FORM ==================== -->
+  <section id="quote" class="py-16 bg-brandNavy text-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold">Request a Free Travel Quote</h2>
+        <p class="text-brandSky mt-2">All services cost you NOTHING EXTRA—share a few details below to get started.</p>
+      </div>
+
+      <form id="quote-form" class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-5">
+        <input type="hidden" name="access_key" class="web3forms-key" />
+        <input type="hidden" name="subject" value="New Trip Quote Request - Dr. Steve Travel" />
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Full Name *</label>
+            <input type="text" name="name" required placeholder="Jane Doe"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Email Address *</label>
+            <input type="email" name="email" required placeholder="jane@example.com"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Destination or Trip Type</label>
+            <input type="text" name="destination" placeholder="e.g., Disney, Cruise, Universal, All-Inclusive"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Approximate Dates / Month</label>
+            <input type="text" name="dates" placeholder="e.g., Summer 2027 or Flexible"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Travelers (Adults & Kids Ages)</label>
+            <input type="text" name="travelers" placeholder="e.g., 2 Adults, 2 Kids (12, 15)"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Want Credit Card Points Tips? (Optional)</label>
+            <input type="text" name="points_interest" placeholder="e.g., Yes! Tell me what cards I hold or want"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1">Tell Me About Your Dream Trip *</label>
+          <textarea name="message" rows="4" required placeholder="Must-see ports, resort vibe, celebration details, estimated budget, or any questions..."
+            class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brandNavy"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-brandNavy text-white font-bold py-3.5 rounded-xl hover:bg-brandDark transition shadow-md">
+          Send Quote Request
+        </button>
+        <p id="quote-status" class="text-center text-sm font-medium hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== CLIENT REVIEWS & SUBMISSION ==================== -->
+  <section id="reviews" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-12">
+      <h2 class="text-2xl sm:text-3xl font-bold text-brandNavy">What Travelers Are Saying</h2>
+      <p class="text-slate-600 mt-2">Verified client recommendations from families, couples, and travelers.</p>
+    </div>
+
+    <!-- 2-Column Grid for Balanced Display of Your 4 Reviews -->
+    <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12"></div>
+
+    <div class="text-center">
+      <button onclick="document.getElementById('review-form-box').classList.toggle('hidden')"
+        class="inline-flex items-center gap-2 border-2 border-brandNavy text-brandNavy font-bold px-6 py-3 rounded-xl hover:bg-brandNavy hover:text-white transition">
+        ✍️ Traveled with Dr. Steve? Share a Review
+      </button>
+    </div>
+
+    <div id="review-form-box" class="hidden max-w-2xl mx-auto mt-8 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-md">
+      <h3 class="text-xl font-bold text-brandNavy mb-2">Submit a Client Review</h3>
+      <p class="text-sm text-slate-600 mb-5">Thank you for traveling with Dr. Steve Travel! Your feedback helps future travelers.</p>
+      
+      <form id="review-form" class="space-y-4">
+        <input type="hidden" name="access_key" class="web3forms-key" />
+        <input type="hidden" name="subject" value="New Client Review Submitted - Dr. Steve Travel" />
+        <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Your Name (as you'd like it shown) *</label>
+            <input type="text" name="reviewer_name" required placeholder="e.g., Alex & Sam R."
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Trip Destination *</label>
+            <input type="text" name="trip_taken" required placeholder="e.g., Greek Isles Cruise"
+              class="w-full rounded-lg border border-slate-300 px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-brandNavy" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1">Rating</label>
+          <select name="rating" class="w-full rounded-lg border border-slate-300 px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-brandNavy">
+            <option value="5">★★★★★ (5/5 - Amazing!)</option>
+            <option value="4">★★★★☆ (4/5 - Great)</option>
+            <option value="3">★★★☆☆ (3/5 - Good)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1">Your Review *</label>
+          <textarea name="review_text" rows="3" required placeholder="Share what you loved about your trip or planning experience..."
+            class="w-full rounded-lg border border-slate-300 px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-brandNavy"></textarea>
+        </div>
+
+        <button type="submit" class="w-full bg-brandNavy text-white font-bold py-3 rounded-xl hover:bg-brandDark transition">
+          Submit Review
+        </button>
+        <p id="review-status" class="text-center text-sm font-medium hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== SOCIAL HUB & LIVE INSTAGRAM FEED ==================== -->
+  <section id="social" class="py-16 bg-brandIce border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-brandNavy">Follow Along on Social Media</h2>
+      <p class="text-slate-600 mt-2 mb-6">
+        Catch live trip updates, cruise tips, points strategies, and flash deals across Facebook, Instagram, and TikTok.
+      </p>
+
+<!-- Social Channel Icons -->
+      <div class="flex flex-wrap justify-center gap-4 mb-10">
+        <a id="social-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook" title="Follow on Facebook"
+           class="inline-flex items-center justify-center w-12 h-12 bg-white border border-slate-200 text-brandNavy rounded-full shadow-sm hover:bg-brandNavy hover:text-white hover:border-brandNavy transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        </a>
+
+        <a id="social-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram" title="Follow @dr.steve.travel on Instagram"
+           class="inline-flex items-center justify-center w-12 h-12 bg-white border border-slate-200 text-brandNavy rounded-full shadow-sm hover:bg-brandNavy hover:text-white hover:border-brandNavy transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+
+        <a id="social-tt" href="#" target="_blank" rel="noopener" aria-label="TikTok" title="Watch @drstevetravel on TikTok"
+           class="inline-flex items-center justify-center w-12 h-12 bg-white border border-slate-200 text-brandNavy rounded-full shadow-sm hover:bg-brandNavy hover:text-white hover:border-brandNavy transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </a>
+      </div>
+
+      <!-- 
+        NICE-TO-HAVE #1: LIVE INSTAGRAM FEED
+        1. Create a free account at https://behold.so or https://elfsight.com
+        2. Connect @dr.steve.travel and copy their 1-line embed code
+        3. Paste it inside the div below!
+      -->
+      <div id="instagram-feed-embed" class="bg-white border border-dashed border-brandSky rounded-2xl p-10 text-slate-500">
+        <p class="font-medium text-brandNavy mb-2">Live Instagram Feed (@dr.steve.travel)</p>
+        <p class="text-sm max-w-md mx-auto">
+          Connect <strong>@dr.steve.travel</strong> using a free widget from <strong>Behold.so</strong> or <strong>Elfsight</strong> and paste your embed snippet right here in <code>index.html</code>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+<!-- ==================== LINKTREE & VENDOR MINI-SITES ====================
+<section id="links" class="py-16 bg-brandIce border-b border-slate-200">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6">
+    <div class="text-center mb-8">
+      <h2 class="text-2xl sm:text-3xl font-bold text-brandNavy">Quick Links & Partner Portals</h2>
+      <p class="text-slate-600 mt-2">Browse preferred cruise lines, theme parks, social channels, or jump straight to a quote.</p>
+    </div>
+    <div id="links-container" class="space-y-3"></div>
+  </div>
+</section>
+========================================================================== -->
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-brandDark text-slate-300 py-10 text-center text-sm">
+    <div class="max-w-5xl mx-auto px-4">
+      <p class="font-semibold text-white text-base mb-1">Dr. Steve Travel</p>
+      <p class="mb-4">Disney • Cruises • Universal • All-Inclusives • Tours • Luxury Travel</p>
+      
+<div class="flex justify-center gap-6 mb-5 text-brandSky">
+        <a id="footer-fb" href="#" target="_blank" rel="noopener" aria-label="Facebook" title="Follow on Facebook" class="hover:text-white transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        </a>
+        <a id="footer-ig" href="#" target="_blank" rel="noopener" aria-label="Instagram" title="Follow @dr.steve.travel on Instagram" class="hover:text-white transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a id="footer-tt" href="#" target="_blank" rel="noopener" aria-label="TikTok" title="Watch @drstevetravel on TikTok" class="hover:text-white transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </a>
+        <a id="footer-li" href="#" target="_blank" rel="noopener" aria-label="LinkedIn" title="Connect on LinkedIn" class="hidden hover:text-white transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+      </div>
+
+      <p class="text-xs text-slate-400">&copy; <span id="year"></span> Dr. Steve Travel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="data.js"></script>
+  <script>
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Populate Web3Forms Access Keys
+    document.querySelectorAll('.web3forms-key').forEach(el => {
+      el.value = SITE_CONFIG.web3formsKey;
+    });
+
+    // Populate Social Links across About, Social Hub & Footer
+    const s = SITE_CONFIG.socials;
+    ['about-fb', 'social-fb', 'footer-fb'].forEach(id => document.getElementById(id).href = s.facebook);
+    ['about-ig', 'social-ig', 'footer-ig'].forEach(id => document.getElementById(id).href = s.instagram);
+    ['about-tt', 'social-tt', 'footer-tt'].forEach(id => document.getElementById(id).href = s.tiktok);
+  
+
+    if (s.linkedin) {
+      ['about-li', 'footer-li'].forEach(id => {
+        const el = document.getElementById(id);
+        el.href = s.linkedin;
+        el.classList.remove('hidden');
+      });
+    }
+
+   // Render About Section
+    const aboutPhoto = document.getElementById('about-photo');
+    if (SITE_CONFIG.about.image) {
+      aboutPhoto.src = SITE_CONFIG.about.image;
+      aboutPhoto.alt = SITE_CONFIG.about.imageAlt || "Dr. Steve Travel";
+    }
+
+    document.getElementById('about-badge').textContent = SITE_CONFIG.about.badge;
+    document.getElementById('about-headline').textContent = SITE_CONFIG.about.headline;
+    
+    const aboutParas = document.getElementById('about-paragraphs');
+    SITE_CONFIG.about.paragraphs.forEach(p => {
+      aboutParas.innerHTML += `<p>${p}</p>`;
+    });
+
+    const aboutList = document.getElementById('about-highlights');
+    SITE_CONFIG.about.highlights.forEach(item => {
+      aboutList.innerHTML += `
+        <li class="flex items-start gap-2.5">
+          <span class="text-brandNavy font-bold mt-0.5">✓</span>
+          <span>${item}</span>
+        </li>
+      `;
+    });
+
+  
+ // Render Links / Vendor Mini-Sites
+ /*   
+ const linksContainer = document.getElementById('links-container');
+    SITE_CONFIG.links.forEach(link => {
+      const cardClass = link.highlight
+        ? 'bg-brandNavy text-white border-brandNavy hover:bg-brandDark'
+        : 'bg-white text-slate-800 border-slate-200 hover:border-brandNavy';
+      const subClass = link.highlight ? 'text-brandSky' : 'text-slate-500';
+
+      linksContainer.innerHTML += `
+        <a href="${link.url}" ${link.url.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}
+           class="flex items-center justify-between p-4 sm:p-5 rounded-xl border shadow-sm transition transform hover:-translate-y-0.5 ${cardClass}">
+          <div class="flex items-center gap-4">
+            <span class="text-2xl">${link.icon}</span>
+            <div>
+              <div class="font-bold text-base">${link.title}</div>
+              <div class="text-xs sm:text-sm ${subClass}">${link.subtitle}</div>
+            </div>
+          </div>
+          <span class="text-lg font-bold">→</span>
+        </a>
+      `;
+    });
+ */
+
+    // Render Trip & Deal Highlights
+    const highlightsContainer = document.getElementById('highlights-container');
+    SITE_CONFIG.highlights.forEach(item => {
+      highlightsContainer.innerHTML += `
+        <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm flex flex-col">
+          <img src="${item.image}" alt="${item.title}" class="h-48 w-full object-cover" />
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="inline-block bg-brandIce text-brandNavy text-xs font-bold px-2.5 py-1 rounded-md mb-3">
+                ${item.tag}
+              </span>
+              <h3 class="text-lg font-bold text-brandNavy mb-2">${item.title}</h3>
+              <p class="text-sm text-slate-600 mb-4">${item.description}</p>
+            </div>
+            <a href="${item.linkUrl}" class="text-sm font-bold text-brandNavy hover:underline">
+              ${item.linkText}
+            </a>
+          </div>
+        </div>
+      `;
+    });
+
+    // Render Approved Reviews
+    const reviewsContainer = document.getElementById('reviews-container');
+    SITE_CONFIG.reviews.forEach(rev => {
+      const stars = '★'.repeat(rev.rating) + '☆'.repeat(5 - rev.rating);
+      reviewsContainer.innerHTML += `
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="text-amber-400 text-lg mb-3">${stars}</div>
+            <p class="text-slate-700 text-sm italic leading-relaxed mb-4">"${rev.quote}"</p>
+          </div>
+          <div class="border-t border-slate-100 pt-3">
+            <div class="font-bold text-brandNavy text-sm">${rev.name}</div>
+            <div class="text-xs text-slate-500">${rev.trip}</div>
+          </div>
+        </div>
+      `;
+    });
+
+    // Handle AJAX Form Submissions
+    function setupForm(formId, statusId, successMessage) {
+      const form = document.getElementById(formId);
+      const status = document.getElementById(statusId);
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        status.classList.remove('hidden', 'text-red-600', 'text-green-600');
+        status.textContent = "Sending...";
+
+        const formData = new FormData(form);
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: formData
+        });
+        const result = await response.json();
+
+        if (result.success) {
+          status.textContent = successMessage;
+          status.classList.add('text-green-600');
+          form.reset();
+        } else {
+          status.textContent = "Oops! Please check your Web3Forms Access Key in data.js.";
+          status.classList.add('text-red-600');
+        }
+      });
+    }
+
+    setupForm('quote-form', 'quote-status', "✅ Quote request sent! Dr. Steve will be in touch soon.");
+    setupForm('review-form', 'review-status', "✅ Thank you! Your review has been sent to Dr. Steve.");
+  </script>
+
+  <!-- 
+    NICE-TO-HAVE #2: FUTURE CUSTOM LLM CHATBOT
+    Paste your Chatbase, Botpress, or custom Gemini widget <script> snippet here later!
+  -->
+
+</body>
+</html>

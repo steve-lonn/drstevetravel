@@ -126,25 +126,25 @@ const SITE_CONFIG = {
   // 6. Approved Client Reviews (Imported from your Facebook Recommendations!)
   reviews: [
     {
-      name: "Todd Wolfe",
+      name: "Todd W.",
       trip: "25th Anniversary Mediterranean Cruise",
       rating: 5,
       quote: "We just returned from the trip of a lifetime—an unforgettable 25th anniversary cruise—and it was all thanks to Dr. Steve Travel. He didn't just plan a vacation. He crafted an experience that was thoughtful, flawless, and beyond anything we could've pulled off ourselves. Our itinerary was a dream: Rome, Venice, Sicily, the Amalfi Coast, Portofino, Montenegro, Dubrovnik, Split, and La Spezia. Every port had something magical."
     },
     {
-      name: "Michele Meagher Huston",
+      name: "Michele H.",
       trip: "Alaskan Cruise",
       rating: 5,
       quote: "Dr. Steve did a great job helping to plan our Alaskan cruise. He had great suggestions for excursions that my family really enjoyed. He also sent us detailed information about how those excursions would work when we arrived in Port. That was very helpful when we didn't have Internet at one of the ports due to some problems with the cell tower. Thanks for all the help Dr. Steve!"
     },
     {
-      name: "Karen Markovitz",
+      name: "Karen M.",
       trip: "Sedona Tours & Hotel Getaway",
       rating: 5,
       quote: "Steve was very helpful in planning some tours while we were in Sedona. Both trips were very enjoyable and informative. Steve also was a big help in getting us hotel reservations when I realized I had the wrong days. The hotel he found was fabulous!"
     },
     {
-      name: "Jen Green",
+      name: "Jen G.",
       trip: "Family Vacation",
       rating: 5,
       quote: "Dr. Steve took amazing care of our family. He was detail oriented, great at problem solving (we can be high maintenance) and got us fantastic deals."
